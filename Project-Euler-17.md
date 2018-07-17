@@ -1,4 +1,5 @@
-
+#プログラム(C++)
+9999までは解けることになっています。
 ```cpp
 #include <iostream>
 #include <math.h>
