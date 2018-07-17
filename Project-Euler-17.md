@@ -1,4 +1,6 @@
-#プログラム(C++)
+## 解説
+[ProjectEuler17.pdf](https://pb10001.github.io/ProjectEuler17.pdf)
+## プログラミング(C++)による解法
 9999までは解けることになっています。
 ```cpp
 #include <iostream>
