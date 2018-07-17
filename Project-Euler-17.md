@@ -62,7 +62,7 @@ int main(void){
     D[2]=7;//hundred
     D[3]=8;//thousand
     int n;
-    cin >> n;
+    cin >> n;//標準入力から整数を受け取る
     cout<<"答え: "<<solve(n)<<endl;
  }
 int solve(int n){
@@ -74,9 +74,7 @@ int solve(int n){
     else{
         /* 3桁以上の場合 */
         int digitLength = 2;
-        while(n>=pow(10, digitLength)){
-            digitLength++;
-        }
+        while(n>=pow(10, digitLength)) digitLength++;
         digitLength--;
         int num = pow(10, digitLength);
         S[n]=n%num==0?solve(n-1)+A[n/num]+D[digitLength]:solve(n-n%num)+solve(n%num)+(n%num)*(A[n/num]+D[digitLength]+3);
