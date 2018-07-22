@@ -27,5 +27,3 @@ problem26 = do
     let list = takeWhile (<1000) $ [x|x<-[7..], isPrime x]--2と5は循環小数を作らないので除外
     print $ findLongLoop 1 list
 ```
-
-<iframe src="https://paiza.io/projects/e/t4BOy4Fxx9-097ZW6Fgd6g?theme=twilight" width="100%" height="500" scrolling="no" seamless="seamless"></iframe>
